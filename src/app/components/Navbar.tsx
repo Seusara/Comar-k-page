@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+﻿import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 
@@ -30,7 +30,7 @@ export function Navbar() {
         <div className="flex items-center justify-between h-16 lg:h-20">
 
           {/* Logo */}
-          <img src="/src/assets/logos/comark.png" className="h-16 w-auto max-h-full" style={{ filter: 'brightness(0) invert(1)' }} alt="Comar-K" />
+          <img src="/logos/comark.png" className="h-16 w-auto max-h-full" style={{ filter: 'brightness(0) invert(1)' }} alt="Comar-K" />
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center gap-8">
@@ -93,3 +93,4 @@ export function Navbar() {
     </nav>
   );
 }
+

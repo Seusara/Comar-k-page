@@ -1,10 +1,10 @@
 import { motion } from 'motion/react';
 
 const clients = [
-  { name: 'Ferretería Solap',          category: 'Comercio',    initial: 'FS', color: '#E8A020', logo: '/src/assets/logos/solap.png',            imgClass: 'h-28 sm:h-40 max-w-[260px] sm:max-w-[380px]' },
-  { name: 'Ferretería La Conse',       category: 'Comercio',    initial: 'LC', color: '#00D4FF', logo: undefined,                                imgClass: '' },
-  { name: 'Restaurante San José',      category: 'Gastronomía', initial: 'SJ', color: '#E25C5C', logo: '/src/assets/logos/sanjose.png',           imgClass: 'h-28 sm:h-40 max-w-[260px] sm:max-w-[380px]' },
-  { name: 'Material Eléctrico Laguna', category: 'Comercio',    initial: 'ME', color: '#22C55E', logo: '/src/assets/logos/materialelectrico.png', imgClass: 'h-20 sm:h-28 max-w-[220px] sm:max-w-[320px]' },
+  { name: 'Ferretería Solap',          category: 'Comercio',    initial: 'FS', color: '#E8A020', logo: '/logos/solap.png',            imgClass: 'h-28 sm:h-40 max-w-[260px] sm:max-w-[380px]' },
+  { name: 'Ferretería La Conse',       category: 'Comercio',    initial: 'LC', color: '#00D4FF', logo: undefined,                     imgClass: '' },
+  { name: 'Restaurante San José',      category: 'Gastronomía', initial: 'SJ', color: '#E25C5C', logo: '/logos/sanjose.png',           imgClass: 'h-28 sm:h-40 max-w-[260px] sm:max-w-[380px]' },
+  { name: 'Material Eléctrico Laguna', category: 'Comercio',    initial: 'ME', color: '#22C55E', logo: '/logos/materialelectrico.png', imgClass: 'h-20 sm:h-28 max-w-[220px] sm:max-w-[320px]' },
 ];
 
 export function Clients() {
@@ -32,7 +32,6 @@ export function Clients() {
           </p>
         </motion.div>
 
-        {/* Client list — más como un portafolio, menos como cards genéricas */}
         <div className="border-t border-[#141414]">
           {clients.map((client, index) => (
             <motion.div
@@ -71,7 +70,6 @@ export function Clients() {
           ))}
         </div>
 
-        {/* CTA */}
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}

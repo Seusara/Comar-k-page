@@ -13,7 +13,7 @@ export function Footer() {
           {/* Marca */}
           <div className="lg:col-span-2">
             <div className="mb-4">
-              <img src="/src/assets/logos/comark.png" className="h-24 w-auto" style={{ filter: 'brightness(0) invert(1)' }} alt="Comar-K" />
+              <img src="/logos/comark.png" className="h-24 w-auto" style={{ filter: 'brightness(0) invert(1)' }} alt="Comar-K" />
             </div>
             <p className="text-[#444] text-sm max-w-xs leading-relaxed">
               Páginas web para negocios locales. Sin anticipos, sin contratos.

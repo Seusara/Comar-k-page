@@ -18,7 +18,7 @@ export function Hero() {
       <div className="relative max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32">
         <div className="grid lg:grid-cols-2 gap-16 lg:gap-20 items-center">
 
-          {/* Left Column — cada elemento entra escalonado */}
+          {/* Left Column */}
           <div className="text-center lg:text-left">
 
             <motion.div
@@ -126,7 +126,6 @@ export function Hero() {
           >
             <div className="absolute inset-4 bg-[#00D4FF]/8 rounded-3xl blur-3xl" />
 
-            {/* Browser card flotando */}
             <motion.div
               animate={{ y: [-6, 6, -6] }}
               transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
@@ -134,7 +133,6 @@ export function Hero() {
             >
               <div className="bg-[#0F0F0F] rounded-2xl border border-[#1E1E1E] overflow-hidden shadow-2xl">
 
-                {/* Barra del browser */}
                 <div className="flex items-center gap-2 px-4 py-3 bg-[#141414] border-b border-[#1E1E1E]">
                   <div className="flex gap-1.5">
                     <div className="w-2.5 h-2.5 rounded-full bg-[#2A2A2A]" />
@@ -146,12 +144,11 @@ export function Hero() {
                   </div>
                 </div>
 
-                {/* Sitio simulado — Ferretería Solap */}
                 <div className="bg-[#0C0C0C]">
 
                   <div className="flex items-center justify-between px-6 py-3 border-b border-[#181818]">
                     <div className="flex items-center gap-2">
-                      <img src="/src/assets/logos/solap.png" className="h-5 w-20 object-contain filter brightness-0 invert opacity-80" alt="Ferretería Solap" />
+                      <img src="/logos/solap.png" className="h-5 w-20 object-contain filter brightness-0 invert opacity-80" alt="Ferretería Solap" />
                       <span className="text-white text-xs font-medium">Ferretería Solap</span>
                     </div>
                     <div className="flex gap-4">
@@ -197,7 +194,6 @@ export function Hero() {
               </div>
             </motion.div>
 
-            {/* Badge flotante independiente */}
             <motion.div
               animate={{ y: [-4, 4, -4] }}
               transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut' }}
