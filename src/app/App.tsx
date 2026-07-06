@@ -6,6 +6,7 @@ import { Services } from './components/Services';
 import { HowItWorks } from './components/HowItWorks';
 import { Pricing } from './components/Pricing';
 import { Clients } from './components/Clients';
+import { FAQ } from './components/FAQ';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { Cursor } from './components/Cursor';
@@ -34,6 +35,7 @@ export default function App() {
       <HowItWorks />
       <Pricing />
       <Clients />
+      <FAQ />
       <Contact />
       <Footer />
       <Toaster
