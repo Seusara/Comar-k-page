@@ -10,6 +10,7 @@ import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { Cursor } from './components/Cursor';
 import { ScrollProgress } from './components/ScrollProgress';
+import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 
 export default function App() {
   return (
@@ -25,6 +26,7 @@ export default function App() {
       />
       <ScrollProgress />
       <Cursor />
+      <FloatingWhatsApp />
       <Navbar />
       <Hero />
       <Stats />
@@ -34,9 +36,9 @@ export default function App() {
       <Clients />
       <Contact />
       <Footer />
-      <Toaster 
+      <Toaster
         theme="dark"
-        position="bottom-right"
+        position="bottom-left"
         toastOptions={{
           style: {
             background: '#111111',
