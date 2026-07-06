@@ -1,54 +1,50 @@
 import { motion } from 'motion/react';
 import { Check } from 'lucide-react';
+import { WHATSAPP_URL } from '../lib/contact';
 
 const plans = [
   {
-    name: 'Página gratis',
-    price: '$0',
-    description: 'Para arrancar sin riesgo.',
+    name: 'Inicio (prototipo)',
+    price: 'Desde $200',
+    description: 'Diseño de un prototipo de cómo quieres tu app o página.',
     features: [
+      'Prototipo funcional a tu medida',
       'Diseño personalizado',
-      'Hosting básico incluido',
-      'Entrega en 7–15 días',
-      'Dominio opcional (+$400/año)',
+      'Cotización según el alcance del proyecto',
     ],
-    cta: 'Empezar gratis',
+    finePrint: 'El precio final depende del alcance: te damos una cotización personalizada tras conocer tu proyecto.',
+    cta: 'Solicita tu cotización',
     popular: false,
   },
   {
-    name: 'Con soporte',
+    name: 'Mantenimiento mensual',
     price: '$200',
     period: '/mes',
-    description: 'Para quien prefiere delegar.',
+    description: 'Opcional, para quien prefiere delegar.',
     features: [
-      'Actualizaciones incluidas',
-      'Soporte por WhatsApp',
-      'Respaldo mensual',
-      'Cambios menores sin costo',
+      'Respaldos periódicos',
+      'Corrección de fallos',
+      'Soporte continuo',
     ],
-    cta: 'Agregar soporte',
+    finePrint: 'Es opcional. Si no lo contratas, tu app sigue siendo tuya — simplemente no incluye respaldos, corrección de fallos ni soporte continuo de nuestra parte.',
+    cta: 'Solicita tu cotización',
     popular: true,
   },
   {
-    name: 'Proyecto especial',
+    name: 'Cambios / actualizaciones',
     price: 'Cotización',
-    description: 'Para requerimientos específicos.',
+    description: 'Se cotizan aparte según la complejidad del cambio solicitado.',
     features: [
       'Nuevas secciones o páginas',
       'Integraciones externas',
-      'Funciones a medida',
-      'Soporte dedicado',
+      'Ajustes a medida',
     ],
-    cta: 'Cotizar',
+    cta: 'Solicita tu cotización',
     popular: false,
   },
 ];
 
 export function Pricing() {
-  const scrollToContact = () => {
-    document.getElementById('contacto')?.scrollIntoView({ behavior: 'smooth' });
-  };
-
   return (
     <section id="precios" className="py-24 lg:py-32 bg-[#0A0A0A]">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
@@ -79,7 +75,7 @@ export function Pricing() {
                   <p className="text-[#444] text-sm">{plan.description}</p>
                 </div>
 
-                <div className="space-y-3 mb-7">
+                <div className="space-y-3 mb-5">
                   {plan.features.map((feature) => (
                     <div key={feature} className="flex items-start gap-3">
                       <Check
@@ -91,16 +87,22 @@ export function Pricing() {
                   ))}
                 </div>
 
-                <button
-                  onClick={scrollToContact}
-                  className={`w-full py-3 rounded-xl font-semibold text-sm transition-all duration-200 ${
+                {plan.finePrint && (
+                  <p className="text-[#3A3A3A] text-xs leading-relaxed mb-5">{plan.finePrint}</p>
+                )}
+
+                <a
+                  href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`w-full py-3 rounded-xl font-semibold text-sm transition-all duration-200 flex items-center justify-center ${
                     plan.popular
                       ? 'bg-[#00D4FF] text-[#0A0A0A] hover:bg-[#00BFEF]'
                       : 'bg-[#141414] text-[#777] border border-[#1E1E1E] hover:text-white hover:border-[#333]'
                   }`}
                 >
                   {plan.cta}
-                </button>
+                </a>
               </>
             );
 
