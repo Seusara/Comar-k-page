@@ -1,6 +1,7 @@
 ﻿import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import { WHATSAPP_URL } from '../lib/contact';
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -43,12 +44,14 @@ export function Navbar() {
                 {item.charAt(0).toUpperCase() + item.slice(1)}
               </button>
             ))}
-            <button
-              onClick={() => scrollToSection('contacto')}
+            <a
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="px-5 py-2 bg-gradient-to-r from-[#00D4FF] to-[#00A8CC] rounded-full text-[#0A0A0A] font-semibold text-sm hover:shadow-lg hover:shadow-[#00D4FF]/25 transition-all duration-200 hover:scale-[1.03]"
             >
-              Empezar gratis
-            </button>
+              Solicita tu cotización
+            </a>
           </div>
 
           {/* Mobile Menu Button */}
@@ -80,12 +83,15 @@ export function Navbar() {
                   {item.charAt(0).toUpperCase() + item.slice(1)}
                 </button>
               ))}
-              <button
-                onClick={() => scrollToSection('contacto')}
-                className="w-full mt-4 px-6 py-3 bg-gradient-to-r from-[#00D4FF] to-[#00A8CC] rounded-full text-[#0A0A0A] font-semibold text-sm"
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => setIsOpen(false)}
+                className="block w-full mt-4 px-6 py-3 bg-gradient-to-r from-[#00D4FF] to-[#00A8CC] rounded-full text-[#0A0A0A] font-semibold text-sm text-center"
               >
-                Empezar gratis
-              </button>
+                Solicita tu cotización
+              </a>
             </div>
           </motion.div>
         )}

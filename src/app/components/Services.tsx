@@ -5,7 +5,7 @@ const services = [
   {
     icon: Globe,
     title: 'Páginas web',
-    description: 'Diseño moderno y responsivo, entregado sin costo inicial.',
+    description: 'Diseño moderno y responsivo. Cotización según el alcance de tu proyecto.',
     accent: '#00D4FF',
   },
   {

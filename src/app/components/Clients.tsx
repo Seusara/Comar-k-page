@@ -79,7 +79,7 @@ export function Clients() {
         >
           <div>
             <p className="text-white font-semibold text-lg">¿Tu negocio podría ser el siguiente?</p>
-            <p className="text-[#555] text-sm mt-1">Sin costo, sin contratos.</p>
+            <p className="text-[#555] text-sm mt-1">Sin anticipos, sin contratos.</p>
           </div>
           <button
             onClick={scrollToContact}

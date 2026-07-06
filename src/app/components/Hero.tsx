@@ -1,5 +1,6 @@
 import { motion } from 'motion/react';
 import { ArrowRight, Clock, CheckCircle2 } from 'lucide-react';
+import { WHATSAPP_URL } from '../lib/contact';
 
 export function Hero() {
   const scrollToSection = (id: string) => {
@@ -66,7 +67,7 @@ export function Hero() {
               transition={{ duration: 0.6, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
               className="text-lg text-[#666] mb-3 leading-relaxed max-w-md mx-auto lg:mx-0"
             >
-              Hacemos tu página web sin costo. Tú decides si quieres soporte después.
+              Diseñamos tu página o app a la medida. Si no te funciona, no lo pagas.
             </motion.p>
 
             <motion.p
@@ -84,13 +85,15 @@ export function Hero() {
               transition={{ duration: 0.6, delay: 0.36, ease: [0.16, 1, 0.3, 1] }}
               className="flex flex-col sm:flex-row gap-3 mb-10 justify-center lg:justify-start"
             >
-              <button
-                onClick={() => scrollToSection('contacto')}
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="group px-7 py-3.5 bg-gradient-to-r from-[#00D4FF] to-[#00A8CC] rounded-full text-[#0A0A0A] font-semibold text-sm hover:shadow-xl hover:shadow-[#00D4FF]/25 transition-all duration-200 hover:scale-[1.03] flex items-center justify-center gap-2"
               >
-                Quiero mi página gratis
+                Solicita tu cotización
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
-              </button>
+              </a>
 
               <button
                 onClick={() => scrollToSection('clientes')}
