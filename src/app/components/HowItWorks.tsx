@@ -7,7 +7,7 @@ const steps = [
   },
   {
     title: 'Diseñamos y entregamos',
-    description: 'En 7 a 15 días tienes tu sitio listo, sin costo.',
+    description: 'En 7 a 15 días tienes tu prototipo listo. Costo final según el alcance.',
   },
   {
     title: 'Tú decides qué sigue',
