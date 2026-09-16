@@ -5,7 +5,6 @@ import { WHATSAPP_URL } from '../lib/contact';
 const plans = [
   {
     name: 'Inicio (prototipo)',
-    price: 'Desde $200',
     description: 'Diseño de un prototipo de cómo quieres tu app o página.',
     features: [
       'Prototipo funcional a tu medida',
@@ -18,8 +17,6 @@ const plans = [
   },
   {
     name: 'Mantenimiento mensual',
-    price: '$200',
-    period: '/mes',
     description: 'Opcional, para quien prefiere delegar.',
     features: [
       'Respaldos periódicos',
@@ -32,7 +29,6 @@ const plans = [
   },
   {
     name: 'Cambios / actualizaciones',
-    price: 'Cotización',
     description: 'Se cotizan aparte según la complejidad del cambio solicitado.',
     features: [
       'Nuevas secciones o páginas',
@@ -46,7 +42,7 @@ const plans = [
 
 export function Pricing() {
   return (
-    <section id="precios" className="py-24 lg:py-32 bg-[#0A0A0A]">
+    <section id="planes" className="py-24 lg:py-32 bg-[#0A0A0A]">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
 
         <motion.div
@@ -56,7 +52,7 @@ export function Pricing() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <p className="text-[#444] text-sm font-medium uppercase tracking-widest mb-3">Precios</p>
+          <p className="text-[#444] text-sm font-medium uppercase tracking-widest mb-3">Planes</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight">
             Sin letra chiquita
           </h2>
@@ -68,10 +64,6 @@ export function Pricing() {
               <>
                 <div className="mb-6">
                   <p className="text-[#555] text-sm mb-1">{plan.name}</p>
-                  <div className="flex items-baseline gap-1 mb-1">
-                    <span className="text-4xl font-bold text-white tracking-tight">{plan.price}</span>
-                    {plan.period && <span className="text-[#444] text-base">{plan.period}</span>}
-                  </div>
                   <p className="text-[#444] text-sm">{plan.description}</p>
                 </div>
 

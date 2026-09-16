@@ -33,7 +33,6 @@ export function Services() {
     <section id="servicios" className="py-24 lg:py-32 bg-[#0A0A0A]">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
 
-        {/* Heading — alineado a la izquierda, no centrado */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}

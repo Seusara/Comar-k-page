@@ -115,7 +115,7 @@ export function HowItWorks() {
           transition={{ duration: 0.5, delay: 0.5 }}
           className="text-center text-xs text-[#333] mt-14"
         >
-          Mantenimiento opcional desde <span className="text-[#00D4FF]">$200 MXN/mes</span>
+          Mantenimiento opcional · <span className="text-[#00D4FF]">cotización personalizada</span>
         </motion.p>
       </div>
     </section>

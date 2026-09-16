@@ -35,7 +35,7 @@ export function Navbar() {
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center gap-8">
-            {['servicios', 'clientes', 'precios', 'contacto'].map((item) => (
+            {['servicios', 'clientes', 'planes', 'contacto'].map((item) => (
               <button
                 key={item}
                 onClick={() => scrollToSection(item)}
@@ -74,7 +74,7 @@ export function Navbar() {
             className="lg:hidden bg-[#0D0D0D] border-t border-[#1A1A1A]"
           >
             <div className="px-6 py-6 space-y-1">
-              {['servicios', 'clientes', 'precios', 'contacto'].map((item) => (
+              {['servicios', 'clientes', 'planes', 'contacto'].map((item) => (
                 <button
                   key={item}
                   onClick={() => scrollToSection(item)}

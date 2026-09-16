@@ -2,7 +2,7 @@ import { motion } from 'motion/react';
 
 const stats = [
   { value: '15+', label: 'Sitios entregados' },
-  { value: 'Desde $200', label: 'Prototipo inicial' },
+  { value: '$0', label: 'Anticipo requerido' },
   { value: '7–15', label: 'Días de entrega' },
   { value: '100%', label: 'Responsivos' },
 ];

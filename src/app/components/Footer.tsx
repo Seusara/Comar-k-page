@@ -25,7 +25,7 @@ export function Footer() {
           <div>
             <p className="text-[#333] text-xs font-medium uppercase tracking-widest mb-4">Secciones</p>
             <div className="space-y-2.5">
-              {['servicios', 'clientes', 'precios', 'contacto'].map((item) => (
+              {['servicios', 'clientes', 'planes', 'contacto'].map((item) => (
                 <button
                   key={item}
                   onClick={() => scrollToSection(item)}
