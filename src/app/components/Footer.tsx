@@ -7,29 +7,27 @@ export function Footer() {
   };
 
   return (
-    <footer className="bg-[#0A0A0A] border-t border-[#141414] py-12">
+    <footer className="bg-[#060608] border-t border-frost py-12">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-10">
 
-          {/* Marca */}
           <div className="lg:col-span-2">
             <div className="mb-4">
               <img src="/logos/comark.webp" className="h-24 w-auto" style={{ filter: 'brightness(0) invert(1)' }} alt="Comar-K" />
             </div>
-            <p className="text-[#444] text-sm max-w-xs leading-relaxed">
+            <p className="text-[#4A5568] text-sm max-w-xs leading-relaxed">
               Páginas web para negocios locales. Sin anticipos, sin contratos.
             </p>
           </div>
 
-          {/* Links */}
           <div>
-            <p className="text-[#333] text-xs font-medium uppercase tracking-widest mb-4">Secciones</p>
+            <p className="text-[#374151] text-xs font-medium uppercase tracking-widest mb-4">Secciones</p>
             <div className="space-y-2.5">
               {['servicios', 'clientes', 'planes', 'contacto'].map((item) => (
                 <button
                   key={item}
                   onClick={() => scrollToSection(item)}
-                  className="block text-[#444] hover:text-white transition-colors text-sm capitalize"
+                  className="block text-[#4A5568] hover:text-white transition-colors text-sm capitalize"
                 >
                   {item.charAt(0).toUpperCase() + item.slice(1)}
                 </button>
@@ -37,9 +35,8 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Social */}
           <div>
-            <p className="text-[#333] text-xs font-medium uppercase tracking-widest mb-4">Redes</p>
+            <p className="text-[#374151] text-xs font-medium uppercase tracking-widest mb-4">Redes</p>
             <div className="flex gap-2">
               {[
                 { href: `https://wa.me/${WHATSAPP_NUMBER}`, icon: (
@@ -55,7 +52,11 @@ export function Footer() {
                   href={href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-9 h-9 rounded-lg bg-[#0D0D0D] border border-[#161616] flex items-center justify-center text-[#444] hover:text-white hover:border-[#222] transition-all"
+                  className="w-9 h-9 rounded-lg flex items-center justify-center text-[#4A5568] hover:text-[#00D4FF] transition-all duration-200"
+                  style={{
+                    background: 'rgba(0, 212, 255, 0.03)',
+                    boxShadow: 'inset 0 0 0 1px rgba(0, 212, 255, 0.06)',
+                  }}
                 >
                   {icon}
                 </a>
@@ -64,16 +65,16 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="pt-8 border-t border-[#141414] flex flex-col sm:flex-row justify-between items-center gap-3">
-          <p className="text-[#333] text-xs">Comarca Lagunera · México</p>
+        <div className="pt-8 border-t border-frost flex flex-col sm:flex-row justify-between items-center gap-3">
+          <p className="text-[#374151] text-xs">Comarca Lagunera · México</p>
           <div className="flex items-center gap-4">
             <button
               onClick={() => document.getElementById('privacidad')?.scrollIntoView({ behavior: 'smooth' })}
-              className="text-[#333] text-xs hover:text-white transition-colors"
+              className="text-[#374151] text-xs hover:text-white transition-colors"
             >
               Aviso de privacidad
             </button>
-            <p className="text-[#333] text-xs">© 2026 Comar-K Tecnología</p>
+            <p className="text-[#374151] text-xs">© 2026 Comar-K Tecnología</p>
           </div>
         </div>
       </div>

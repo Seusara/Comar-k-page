@@ -33,7 +33,6 @@ export function Hero() {
   const imageScale = useTransform(scrollYProgress, [0, 0.5], [1, 0.95]);
   const textOpacity = useTransform(scrollYProgress, [0, 0.4], [1, 0]);
 
-  // Auto-cycle projects
   useEffect(() => {
     const interval = setInterval(() => {
       setActiveProject((prev) => (prev + 1) % projects.length);
@@ -48,12 +47,12 @@ export function Hero() {
   return (
     <section
       ref={sectionRef}
-      className="relative min-h-screen flex items-center overflow-hidden bg-[#0A0A0A] pt-20"
+      className="relative min-h-screen flex items-center overflow-hidden bg-[#060608] pt-20 spotlight-halo"
     >
-      {/* Subtle grid — only element kept */}
-      <div className="absolute inset-0 bg-[linear-gradient(to_right,#181818_1px,transparent_1px),linear-gradient(to_bottom,#181818_1px,transparent_1px)] bg-[size:3rem_3rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_60%,transparent_100%)]" />
+      {/* Grid background with cyan tint */}
+      <div className="absolute inset-0 grid-bg" />
 
-      <div className="relative max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 w-full">
+      <div className="relative max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 w-full z-10">
         <div className="grid lg:grid-cols-2 gap-16 lg:gap-20 items-center">
 
           {/* Left — Copy */}
@@ -61,33 +60,33 @@ export function Hero() {
             <motion.div
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+              transition={{ duration: 0.6, ease: [0.23, 1, 0.32, 1] }}
             >
-              <span className="text-[#444] text-sm font-medium tracking-wide">
+              <span className="eyebrow-label text-[#4A5568] text-xs font-medium tracking-[0.15em] uppercase">
                 Comarca Lagunera
               </span>
             </motion.div>
 
-            <h1 className="mt-4 text-5xl sm:text-6xl lg:text-[4.25rem] font-bold text-white leading-[1.08] tracking-tight">
+            <h1 className="mt-6 text-5xl sm:text-6xl lg:text-[4.25rem] font-bold text-white leading-[1.08] tracking-tight">
               {['Tecnología', 'que', 'trabaja'].map((word, i) => (
                 <motion.span
                   key={i}
                   initial={{ opacity: 0, y: 24, filter: 'blur(8px)' }}
                   animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
-                  transition={{ duration: 0.6, delay: 0.08 + i * 0.1, ease: [0.16, 1, 0.3, 1] }}
+                  transition={{ duration: 0.6, delay: 0.08 + i * 0.1, ease: [0.23, 1, 0.32, 1] }}
                   className="inline-block mr-[0.3em]"
                 >
                   {word}
                 </motion.span>
               ))}
               <br />
-              <span className="text-[#00D4FF]">
+              <span className="text-gradient-cyan">
                 {['para', 'tu', 'negocio.'].map((word, i) => (
                   <motion.span
                     key={i}
                     initial={{ opacity: 0, y: 24, filter: 'blur(8px)' }}
                     animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
-                    transition={{ duration: 0.6, delay: 0.38 + i * 0.1, ease: [0.16, 1, 0.3, 1] }}
+                    transition={{ duration: 0.6, delay: 0.38 + i * 0.1, ease: [0.23, 1, 0.32, 1] }}
                     className="inline-block mr-[0.25em] last:mr-0"
                   >
                     {word}
@@ -99,8 +98,8 @@ export function Hero() {
             <motion.p
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-              className="text-lg text-[#666] mt-6 mb-3 leading-relaxed max-w-md"
+              transition={{ duration: 0.6, delay: 0.2, ease: [0.23, 1, 0.32, 1] }}
+              className="text-lg text-[#6B7280] mt-6 mb-3 leading-relaxed max-w-md"
             >
               Páginas web, aplicaciones y sistemas a la medida.
               Sin anticipos. Sin contratos forzosos.
@@ -109,14 +108,14 @@ export function Hero() {
             <motion.div
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.36, ease: [0.16, 1, 0.3, 1] }}
+              transition={{ duration: 0.6, delay: 0.36, ease: [0.23, 1, 0.32, 1] }}
               className="flex flex-col sm:flex-row gap-3 mt-8"
             >
               <a
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group px-7 py-3.5 bg-[#00D4FF] rounded-full text-[#0A0A0A] font-semibold text-sm hover:bg-[#00BFEF] transition-all duration-200 hover:scale-[1.03] flex items-center justify-center gap-2"
+                className="btn-press group px-7 py-3.5 bg-[#00D4FF] rounded-full text-[#060608] font-semibold text-sm hover:shadow-[0_0_24px_rgba(0,212,255,0.3)] transition-all duration-200 flex items-center justify-center gap-2"
               >
                 Solicita tu cotización
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
@@ -124,7 +123,7 @@ export function Hero() {
 
               <button
                 onClick={() => scrollToSection('clientes')}
-                className="px-7 py-3.5 border border-[#252525] rounded-full text-[#888] text-sm font-medium hover:border-[#333] hover:text-white transition-all duration-200"
+                className="btn-press px-7 py-3.5 border border-frost rounded-full text-[#9CA3AF] text-sm font-medium hover:border-frost-strong hover:text-white transition-all duration-200"
               >
                 Ver proyectos
               </button>
@@ -135,13 +134,13 @@ export function Hero() {
           <motion.div
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ duration: 1, delay: 0.15, ease: [0.23, 1, 0.32, 1] }}
             className="relative hidden lg:block"
             style={{ y: imageY, scale: imageScale }}
           >
             <div className="relative">
-              {/* Project image */}
-              <div className="rounded-xl overflow-hidden border border-[#1E1E1E] shadow-2xl shadow-black/60">
+              {/* Project image — glass frame */}
+              <div className="rounded-2xl overflow-hidden glass-card">
                 {projects.map((project, index) => (
                   <motion.img
                     key={project.name}
@@ -160,31 +159,31 @@ export function Hero() {
 
               {/* Project info bar */}
               <motion.div
-                className="mt-4 flex items-center justify-between"
+                className="mt-5 flex items-center justify-between"
                 key={activeProject}
                 initial={{ opacity: 0, y: 8 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.4 }}
+                transition={{ duration: 0.4, ease: [0.23, 1, 0.32, 1] }}
               >
                 <div>
                   <p className="text-white text-sm font-medium">
                     {projects[activeProject].name}
                   </p>
-                  <p className="text-[#444] text-xs mt-0.5">
+                  <p className="text-[#4A5568] text-xs mt-0.5">
                     {projects[activeProject].type}
                   </p>
                 </div>
-                <div className="flex items-center gap-2">
-                  <span className="text-[#333] text-xs font-mono">
+                <div className="flex items-center gap-3">
+                  <span className="text-[#374151] text-xs font-mono">
                     {String(activeProject + 1).padStart(2, '0')} / {String(projects.length).padStart(2, '0')}
                   </span>
-                  <div className="flex gap-1">
+                  <div className="flex gap-1.5">
                     {projects.map((_, i) => (
                       <button
                         key={i}
                         onClick={() => setActiveProject(i)}
-                        className={`w-6 h-0.5 rounded-full transition-all duration-300 ${
-                          i === activeProject ? 'bg-[#00D4FF]' : 'bg-[#222]'
+                        className={`w-6 h-[2px] rounded-full transition-all duration-300 ${
+                          i === activeProject ? 'bg-[#00D4FF]' : 'bg-[#1F2937]'
                         }`}
                       />
                     ))}
@@ -201,25 +200,25 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="lg:hidden"
           >
-            <div className="rounded-xl overflow-hidden border border-[#1E1E1E]">
+            <div className="rounded-2xl overflow-hidden glass-card">
               <img
                 src={projects[activeProject].image}
                 alt={projects[activeProject].name}
                 className="w-full h-auto"
               />
             </div>
-            <div className="mt-3 flex items-center justify-between">
+            <div className="mt-4 flex items-center justify-between">
               <div>
                 <p className="text-white text-sm font-medium">{projects[activeProject].name}</p>
-                <p className="text-[#444] text-xs">{projects[activeProject].type}</p>
+                <p className="text-[#4A5568] text-xs">{projects[activeProject].type}</p>
               </div>
-              <div className="flex gap-1">
+              <div className="flex gap-1.5">
                 {projects.map((_, i) => (
                   <button
                     key={i}
                     onClick={() => setActiveProject(i)}
-                    className={`w-5 h-0.5 rounded-full transition-all duration-300 ${
-                      i === activeProject ? 'bg-[#00D4FF]' : 'bg-[#222]'
+                    className={`w-5 h-[2px] rounded-full transition-all duration-300 ${
+                      i === activeProject ? 'bg-[#00D4FF]' : 'bg-[#1F2937]'
                     }`}
                   />
                 ))}

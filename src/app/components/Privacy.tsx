@@ -2,7 +2,7 @@ import { motion } from 'motion/react';
 
 export function Privacy() {
   return (
-    <section id="privacidad" className="py-24 lg:py-32 bg-[#0A0A0A]">
+    <section id="privacidad" className="py-24 lg:py-32 bg-[#060608]">
       <div className="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

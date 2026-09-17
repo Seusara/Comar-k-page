@@ -57,17 +57,19 @@ export function Contact() {
   ];
 
   return (
-    <section id="contacto" className="py-24 lg:py-32 bg-[#0A0A0A]">
-      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="contacto" className="py-24 lg:py-32 bg-[#060608] spotlight-halo">
+      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
+          transition={{ duration: 0.6, ease: [0.23, 1, 0.32, 1] }}
           className="mb-16"
         >
-          <p className="text-[#444] text-sm font-medium uppercase tracking-widest mb-3">Contacto</p>
+          <p className="eyebrow-label text-[#4A5568] text-xs font-medium tracking-[0.15em] uppercase mb-4 max-w-[220px]">
+            Contacto
+          </p>
           <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight">
             Platicamos<br />sin compromiso
           </h2>
@@ -75,16 +77,15 @@ export function Contact() {
 
         <div className="grid lg:grid-cols-2 gap-16">
 
-          {/* Form */}
           <motion.div
             initial={{ opacity: 0, x: -16 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
+            transition={{ duration: 0.6, ease: [0.23, 1, 0.32, 1] }}
           >
             <form onSubmit={handleSubmit} className="space-y-5">
               <div>
-                <Label htmlFor="name" className="text-[#666] text-xs font-medium uppercase tracking-wide mb-2 block">
+                <Label htmlFor="name" className="text-[#6B7280] text-xs font-medium uppercase tracking-wide mb-2 block">
                   Nombre
                 </Label>
                 <Input
@@ -93,13 +94,14 @@ export function Contact() {
                   required
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                  className="bg-[#0D0D0D] border-[#1A1A1A] text-white focus:border-[#00D4FF] rounded-xl h-11 text-sm"
+                  className="bg-transparent text-white rounded-xl h-11 text-sm focus:ring-1 focus:ring-[#00D4FF]/30"
+                  style={{ border: '1px solid rgba(0, 212, 255, 0.08)', background: 'rgba(0, 212, 255, 0.02)' }}
                   placeholder="Tu nombre"
                 />
               </div>
 
               <div>
-                <Label htmlFor="business" className="text-[#666] text-xs font-medium uppercase tracking-wide mb-2 block">
+                <Label htmlFor="business" className="text-[#6B7280] text-xs font-medium uppercase tracking-wide mb-2 block">
                   Negocio
                 </Label>
                 <Input
@@ -108,13 +110,14 @@ export function Contact() {
                   required
                   value={formData.business}
                   onChange={(e) => setFormData({ ...formData, business: e.target.value })}
-                  className="bg-[#0D0D0D] border-[#1A1A1A] text-white focus:border-[#00D4FF] rounded-xl h-11 text-sm"
+                  className="bg-transparent text-white rounded-xl h-11 text-sm focus:ring-1 focus:ring-[#00D4FF]/30"
+                  style={{ border: '1px solid rgba(0, 212, 255, 0.08)', background: 'rgba(0, 212, 255, 0.02)' }}
                   placeholder="Nombre de tu negocio"
                 />
               </div>
 
               <div>
-                <Label htmlFor="whatsapp" className="text-[#666] text-xs font-medium uppercase tracking-wide mb-2 block">
+                <Label htmlFor="whatsapp" className="text-[#6B7280] text-xs font-medium uppercase tracking-wide mb-2 block">
                   WhatsApp
                 </Label>
                 <Input
@@ -123,13 +126,14 @@ export function Contact() {
                   required
                   value={formData.whatsapp}
                   onChange={(e) => setFormData({ ...formData, whatsapp: e.target.value })}
-                  className="bg-[#0D0D0D] border-[#1A1A1A] text-white focus:border-[#00D4FF] rounded-xl h-11 text-sm"
+                  className="bg-transparent text-white rounded-xl h-11 text-sm focus:ring-1 focus:ring-[#00D4FF]/30"
+                  style={{ border: '1px solid rgba(0, 212, 255, 0.08)', background: 'rgba(0, 212, 255, 0.02)' }}
                   placeholder="10 dígitos"
                 />
               </div>
 
               <div>
-                <Label htmlFor="need" className="text-[#666] text-xs font-medium uppercase tracking-wide mb-2 block">
+                <Label htmlFor="need" className="text-[#6B7280] text-xs font-medium uppercase tracking-wide mb-2 block">
                   ¿Qué necesitas?
                 </Label>
                 <Select
@@ -137,10 +141,13 @@ export function Contact() {
                   onValueChange={(value) => setFormData({ ...formData, need: value })}
                   required
                 >
-                  <SelectTrigger className="bg-[#0D0D0D] border-[#1A1A1A] text-white focus:border-[#00D4FF] rounded-xl h-11 text-sm">
+                  <SelectTrigger
+                    className="bg-transparent text-white rounded-xl h-11 text-sm"
+                    style={{ border: '1px solid rgba(0, 212, 255, 0.08)', background: 'rgba(0, 212, 255, 0.02)' }}
+                  >
                     <SelectValue placeholder="Selecciona una opción" />
                   </SelectTrigger>
-                  <SelectContent className="bg-[#111] border-[#1A1A1A]">
+                  <SelectContent className="bg-[#0C0E12] border-frost">
                     <SelectItem value="web">Página web</SelectItem>
                     <SelectItem value="app">App móvil</SelectItem>
                     <SelectItem value="sistema">Sistema a medida</SelectItem>
@@ -150,7 +157,7 @@ export function Contact() {
               </div>
 
               <div>
-                <Label htmlFor="message" className="text-[#666] text-xs font-medium uppercase tracking-wide mb-2 block">
+                <Label htmlFor="message" className="text-[#6B7280] text-xs font-medium uppercase tracking-wide mb-2 block">
                   Tu idea
                 </Label>
                 <Textarea
@@ -158,14 +165,15 @@ export function Contact() {
                   required
                   value={formData.message}
                   onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                  className="bg-[#0D0D0D] border-[#1A1A1A] text-white focus:border-[#00D4FF] rounded-xl min-h-[110px] resize-none text-sm"
+                  className="bg-transparent text-white rounded-xl min-h-[110px] resize-none text-sm focus:ring-1 focus:ring-[#00D4FF]/30"
+                  style={{ border: '1px solid rgba(0, 212, 255, 0.08)', background: 'rgba(0, 212, 255, 0.02)' }}
                   placeholder="Cuéntanos brevemente..."
                 />
               </div>
 
               <button
                 type="submit"
-                className="w-full py-3.5 bg-[#00D4FF] rounded-xl text-[#0A0A0A] font-semibold text-sm hover:bg-[#00BFEF] transition-colors flex items-center justify-center gap-2"
+                className="btn-press w-full py-3.5 bg-[#00D4FF] rounded-xl text-[#060608] font-semibold text-sm hover:shadow-[0_0_24px_rgba(0,212,255,0.3)] transition-all flex items-center justify-center gap-2"
               >
                 <Send className="w-4 h-4" />
                 Enviar por WhatsApp
@@ -173,12 +181,11 @@ export function Contact() {
             </form>
           </motion.div>
 
-          {/* Info lateral */}
           <motion.div
             initial={{ opacity: 0, x: 16 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.15 }}
+            transition={{ duration: 0.6, delay: 0.15, ease: [0.23, 1, 0.32, 1] }}
             className="space-y-4"
           >
             {contactLinks.map(({ href, icon, label, sub }) => (
@@ -187,30 +194,39 @@ export function Contact() {
                 href={href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-4 p-4 bg-[#0D0D0D] border border-[#161616] rounded-xl hover:border-[#222] hover:bg-[#0F0F0F] transition-all duration-200 group"
+                className="flex items-center gap-4 p-4 glass-card rounded-xl group"
               >
-                <div className="w-9 h-9 rounded-lg bg-[#111] border border-[#1A1A1A] flex items-center justify-center text-[#555] group-hover:text-[#00D4FF] group-hover:border-[#00D4FF]/30 transition-all">
+                <div className="w-9 h-9 rounded-lg flex items-center justify-center text-[#4A5568] group-hover:text-[#00D4FF] transition-all"
+                  style={{
+                    background: 'rgba(0, 212, 255, 0.04)',
+                    boxShadow: 'inset 0 0 0 1px rgba(0, 212, 255, 0.08)',
+                  }}
+                >
                   {icon}
                 </div>
                 <div>
                   <p className="text-white text-sm font-medium">{label}</p>
-                  <p className="text-[#444] text-xs mt-0.5">{sub}</p>
+                  <p className="text-[#4A5568] text-xs mt-0.5">{sub}</p>
                 </div>
               </a>
             ))}
 
-            {/* Ubicación */}
-            <div className="flex items-center gap-4 p-4 bg-[#0D0D0D] border border-[#161616] rounded-xl">
-              <div className="w-9 h-9 rounded-lg bg-[#111] border border-[#1A1A1A] flex items-center justify-center text-[#333]">
+            <div className="flex items-center gap-4 p-4 glass-card rounded-xl">
+              <div className="w-9 h-9 rounded-lg flex items-center justify-center text-[#374151]"
+                style={{
+                  background: 'rgba(0, 212, 255, 0.04)',
+                  boxShadow: 'inset 0 0 0 1px rgba(0, 212, 255, 0.08)',
+                }}
+              >
                 <MapPin className="w-4 h-4" strokeWidth={1.5} />
               </div>
               <div>
                 <p className="text-white text-sm font-medium">Ubicación</p>
-                <p className="text-[#444] text-xs mt-0.5">Comarca Lagunera</p>
+                <p className="text-[#4A5568] text-xs mt-0.5">Comarca Lagunera</p>
               </div>
             </div>
 
-            <p className="text-[#333] text-xs leading-relaxed pt-2">
+            <p className="text-[#374151] text-xs leading-relaxed pt-2">
               Respondemos el mismo día. No importa el tamaño de tu negocio.
             </p>
           </motion.div>
