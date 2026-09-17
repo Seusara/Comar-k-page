@@ -17,7 +17,7 @@ import { CookieBanner } from './components/CookieBanner';
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-[#060608] text-white lg:cursor-none">
+    <div className="min-h-screen text-white lg:cursor-none" style={{ background: 'var(--color-midnight-canvas)', color: 'var(--color-frost-glow)' }}>
       <ScrollProgress />
       <Cursor />
       <FloatingWhatsApp />

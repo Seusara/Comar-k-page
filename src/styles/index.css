@@ -2,153 +2,144 @@
 @import './tailwind.css';
 @import './theme.css';
 
-/* ─── Comar-K Design System ─── */
-/* Inspired by frosted-glass cathedral aesthetic, adapted to Comar-K cyan identity */
+/* ═══════════════════════════════════════════
+   Comar-K Design System · AuthKit Language
+   Frosted glass cathedral at midnight
+   ═══════════════════════════════════════════ */
 
 @layer utilities {
-  .bg-gradient-radial {
-    background-image: radial-gradient(var(--tw-gradient-stops));
-  }
-
   html {
     scroll-behavior: smooth;
   }
 
   ::selection {
-    background: rgba(0, 212, 255, 0.18);
-    color: #00D4FF;
+    background: rgba(0, 212, 255, 0.2);
+    color: #d8ecf8;
   }
 
-  ::-webkit-scrollbar {
-    width: 5px;
-  }
-
-  ::-webkit-scrollbar-track {
-    background: #060608;
-  }
-
-  ::-webkit-scrollbar-thumb {
-    background: rgba(0, 212, 255, 0.12);
-    border-radius: 999px;
-  }
-
-  ::-webkit-scrollbar-thumb:hover {
-    background: rgba(0, 212, 255, 0.25);
-  }
+  ::-webkit-scrollbar { width: 5px; }
+  ::-webkit-scrollbar-track { background: #05060f; }
+  ::-webkit-scrollbar-thumb { background: rgba(186, 215, 247, 0.1); border-radius: 999px; }
+  ::-webkit-scrollbar-thumb:hover { background: rgba(186, 215, 247, 0.2); }
 }
 
-/* ─── Glass surfaces ─── */
+/* ─── Glass Surfaces ─── */
 .glass-card {
-  background: rgba(0, 212, 255, 0.02);
-  border: 1px solid rgba(0, 212, 255, 0.06);
+  background: rgba(186, 214, 247, 0.03);
   box-shadow:
-    inset 0 1px 1px rgba(0, 212, 255, 0.08),
-    inset 0 0 48px rgba(0, 212, 255, 0.02),
-    0 16px 32px rgba(0, 0, 0, 0.4);
-  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    rgba(186, 215, 247, 0.12) 0px 0px 0px 1px inset,
+    rgba(199, 211, 234, 0.05) 0px 24px 48px 0px inset,
+    rgba(6, 6, 14, 0.7) 0px 24px 32px 0px;
+  transition: box-shadow 0.3s ease, background 0.3s ease;
 }
 
 .glass-card:hover {
-  border-color: rgba(0, 212, 255, 0.12);
+  background: rgba(186, 214, 247, 0.05);
   box-shadow:
-    inset 0 1px 1px rgba(0, 212, 255, 0.12),
-    inset 0 0 48px rgba(0, 212, 255, 0.04),
-    0 20px 40px rgba(0, 0, 0, 0.5);
+    rgba(186, 215, 247, 0.18) 0px 0px 0px 1px inset,
+    rgba(199, 211, 234, 0.08) 0px 24px 48px 0px inset,
+    rgba(6, 6, 14, 0.8) 0px 24px 32px 0px;
 }
 
 .glass-card-highlight {
-  background: rgba(0, 212, 255, 0.04);
-  border: 1px solid rgba(0, 212, 255, 0.12);
+  background: rgba(186, 214, 247, 0.05);
   box-shadow:
-    inset 0 1px 1px rgba(0, 212, 255, 0.15),
-    inset 0 24px 48px rgba(0, 212, 255, 0.04),
-    0 16px 32px rgba(0, 0, 0, 0.5);
+    rgba(216, 236, 248, 0.2) 0px 1px 1px 0px inset,
+    rgba(168, 216, 245, 0.06) 0px 24px 48px 0px inset,
+    rgba(0, 0, 0, 0.3) 0px 16px 32px 0px;
 }
 
-/* ─── Hairline borders (replace solid borders) ─── */
-.border-frost {
-  border-color: rgba(0, 212, 255, 0.08);
+.glass-pill {
+  background: rgba(186, 214, 247, 0.06);
+  box-shadow: rgba(186, 215, 247, 0.12) 0px 0px 0px 1px inset;
+  transition: background 0.2s ease;
 }
 
-.border-frost-strong {
-  border-color: rgba(0, 212, 255, 0.15);
+.glass-pill:hover {
+  background: rgba(186, 214, 247, 0.1);
 }
 
-/* ─── Spotlight halo ─── */
-.spotlight-halo {
-  position: relative;
+/* ─── Blueprint Grid ─── */
+.grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(186, 215, 247, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(186, 215, 247, 0.04) 1px, transparent 1px);
+  background-size: 5rem 5rem;
+  mask-image: radial-gradient(ellipse 60% 50% at 50% 0%, #000 60%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 60% 50% at 50% 0%, #000 60%, transparent 100%);
 }
 
-.spotlight-halo::before {
+/* ─── Spotlight Halo ─── */
+.spotlight::before {
   content: '';
   position: absolute;
-  top: 0;
+  top: -5%;
   left: 50%;
   transform: translateX(-50%);
   width: 100%;
-  max-width: 900px;
-  height: 500px;
-  background: radial-gradient(
-    ellipse 60% 40% at 50% 0%,
-    rgba(0, 212, 255, 0.08) 0%,
-    rgba(0, 212, 255, 0.03) 40%,
-    transparent 70%
+  max-width: 1000px;
+  height: 600px;
+  background: conic-gradient(
+    at 50% 0%,
+    transparent 40%,
+    rgba(0, 212, 255, 0.08) 48%,
+    rgba(0, 212, 255, 0.12) 50%,
+    rgba(0, 212, 255, 0.08) 52%,
+    transparent 60%
   );
   pointer-events: none;
   z-index: 0;
 }
 
-/* ─── Grid background ─── */
-.grid-bg {
-  background-image:
-    linear-gradient(to right, rgba(0, 212, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(0, 212, 255, 0.03) 1px, transparent 1px);
-  background-size: 4rem 4rem;
-  mask-image: radial-gradient(ellipse 70% 50% at 50% 0%, #000 50%, transparent 100%);
-  -webkit-mask-image: radial-gradient(ellipse 70% 50% at 50% 0%, #000 50%, transparent 100%);
+/* ─── Eyebrow Label (dotDigital substitute: JetBrains Mono) ─── */
+.eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-moon-mist);
 }
 
-/* ─── Section eyebrow with fading lines ─── */
-.eyebrow-label {
+/* ─── Eyebrow with fading flanking lines ─── */
+.eyebrow-lined {
   display: flex;
   align-items: center;
   gap: 1rem;
 }
 
-.eyebrow-label::before,
-.eyebrow-label::after {
+.eyebrow-lined::before,
+.eyebrow-lined::after {
   content: '';
-  flex: 1;
   height: 1px;
-  background: linear-gradient(
-    to right,
-    transparent,
-    rgba(0, 212, 255, 0.12),
-    transparent
-  );
-}
-
-.eyebrow-label::before {
+  flex: 1;
   max-width: 80px;
+  background: linear-gradient(to right, transparent, rgba(186, 215, 247, 0.12), transparent);
 }
 
-.eyebrow-label::after {
-  max-width: 80px;
-}
-
-/* ─── Gradient text ─── */
-.text-gradient-cyan {
-  background: linear-gradient(180deg, #00D4FF 0%, #0090B0 100%);
+/* ─── Gradient Headings (Ice Highlight) ─── */
+.text-ice-gradient {
+  background: linear-gradient(180deg, #d8ecf8 0%, #98c0ef 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
-/* ─── Button press feedback (Emil Kowalski) ─── */
+/* ─── Section Divider ─── */
+.section-divider {
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(186, 215, 247, 0.1), transparent);
+}
+
+/* ─── Button Press Feedback ─── */
 .btn-press {
   transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
 }
-
 .btn-press:active {
   transform: scale(0.97);
+}
+
+/* ─── Glow on CTA hover ─── */
+.glow-cyan:hover {
+  box-shadow: 0 0 24px rgba(0, 212, 255, 0.25), 0 0 6px rgba(0, 212, 255, 0.15);
 }

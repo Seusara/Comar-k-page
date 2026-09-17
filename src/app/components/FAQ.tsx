@@ -1,33 +1,16 @@
 import { motion } from 'motion/react';
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from './ui/accordion';
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from './ui/accordion';
 
 const faqs = [
-  {
-    question: '¿Qué pasa si dejo de pagar el mantenimiento?',
-    answer: 'Tu app sigue siendo tuya y sigue funcionando. Simplemente dejas de recibir respaldos, corrección de fallos y soporte continuo de nuestra parte.',
-  },
-  {
-    question: '¿Qué incluye exactamente el soporte?',
-    answer: 'Respaldos periódicos, corrección de fallos y atención cuando algo no funcione. Los cambios o funciones nuevas se cotizan aparte.',
-  },
-  {
-    question: '¿Puedo cancelar cuando quiera?',
-    answer: 'Sí, el mantenimiento es opcional y puedes cancelarlo cuando quieras.',
-  },
-  {
-    question: '¿Cuánto tarda un prototipo?',
-    answer: 'Depende de la complejidad, normalmente entre 3 y 7 días.',
-  },
+  { question: '¿Qué pasa si dejo de pagar el mantenimiento?', answer: 'Tu app sigue siendo tuya y sigue funcionando. Simplemente dejas de recibir respaldos, corrección de fallos y soporte continuo de nuestra parte.' },
+  { question: '¿Qué incluye exactamente el soporte?', answer: 'Respaldos periódicos, corrección de fallos y atención cuando algo no funcione. Los cambios o funciones nuevas se cotizan aparte.' },
+  { question: '¿Puedo cancelar cuando quiera?', answer: 'Sí, el mantenimiento es opcional y puedes cancelarlo cuando quieras.' },
+  { question: '¿Cuánto tarda un prototipo?', answer: 'Depende de la complejidad, normalmente entre 3 y 7 días.' },
 ];
 
 export function FAQ() {
   return (
-    <section id="faq" className="py-24 lg:py-32 bg-[#080A0C] border-y border-frost">
+    <section id="faq" className="py-28 lg:py-36" style={{ background: 'var(--color-midnight-canvas)' }}>
       <div className="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8">
 
         <motion.div
@@ -37,10 +20,8 @@ export function FAQ() {
           transition={{ duration: 0.6, ease: [0.23, 1, 0.32, 1] }}
           className="text-center mb-16"
         >
-          <p className="eyebrow-label text-[#4A5568] text-xs font-medium tracking-[0.15em] uppercase mb-4 mx-auto max-w-[200px]">
-            FAQ
-          </p>
-          <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight">
+          <p className="eyebrow eyebrow-lined mx-auto max-w-[160px] mb-5">FAQ</p>
+          <h2 className="text-4xl sm:text-5xl font-medium tracking-tight" style={{ color: 'var(--color-ice-highlight)', fontFamily: "'Space Grotesk', sans-serif" }}>
             Preguntas frecuentes
           </h2>
         </motion.div>
@@ -56,12 +37,12 @@ export function FAQ() {
               <AccordionItem
                 key={faq.question}
                 value={`item-${index}`}
-                className="glass-card rounded-xl px-6 last:border-b-0"
+                className="glass-card rounded-xl px-6"
               >
-                <AccordionTrigger className="text-white text-left hover:no-underline">
+                <AccordionTrigger className="text-left hover:no-underline" style={{ color: 'var(--color-frost-glow)' }}>
                   {faq.question}
                 </AccordionTrigger>
-                <AccordionContent className="text-[#6B7280] leading-relaxed">
+                <AccordionContent className="leading-relaxed" style={{ color: 'var(--color-moon-mist)' }}>
                   {faq.answer}
                 </AccordionContent>
               </AccordionItem>
