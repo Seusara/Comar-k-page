@@ -8,10 +8,12 @@ import { Pricing } from './components/Pricing';
 import { Clients } from './components/Clients';
 import { FAQ } from './components/FAQ';
 import { Contact } from './components/Contact';
+import { Privacy } from './components/Privacy';
 import { Footer } from './components/Footer';
 import { Cursor } from './components/Cursor';
 import { ScrollProgress } from './components/ScrollProgress';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
+import { CookieBanner } from './components/CookieBanner';
 
 export default function App() {
   return (
@@ -19,6 +21,7 @@ export default function App() {
       <ScrollProgress />
       <Cursor />
       <FloatingWhatsApp />
+      <CookieBanner />
       <Navbar />
       <Hero />
       <Stats />
@@ -28,6 +31,7 @@ export default function App() {
       <Clients />
       <FAQ />
       <Contact />
+      <Privacy />
       <Footer />
       <Toaster
         theme="dark"

@@ -7,17 +7,17 @@ const projects = [
   {
     name: 'Restaurante San José',
     type: 'Página web',
-    image: '/logos/proyecto-sanjose.png',
+    image: '/logos/proyecto-sanjose.webp',
   },
   {
     name: 'Ferretería Solap',
     type: 'Sistema de pedidos',
-    image: '/logos/proyecto-solap.png',
+    image: '/logos/proyecto-solap.webp',
   },
   {
     name: 'Material Eléctrico Laguna',
     type: 'Dashboard de inventario',
-    image: '/logos/proyecto-material.png',
+    image: '/logos/proyecto-material.webp',
   },
 ];
 

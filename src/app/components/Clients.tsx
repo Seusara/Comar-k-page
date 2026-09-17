@@ -1,10 +1,10 @@
 import { motion } from 'motion/react';
 
 const clients = [
-  { name: 'Ferretería Solap',          category: 'Comercio',    initial: 'FS', color: '#E8A020', logo: '/logos/solap.png',            imgClass: 'h-28 sm:h-40 max-w-[260px] sm:max-w-[380px]' },
-  { name: 'Ferretería La Conse',       category: 'Comercio',    initial: 'LC', color: '#00D4FF', logo: '/logos/laconse500x500.png',    imgClass: 'h-20 sm:h-28 max-w-[220px] sm:max-w-[320px]' },
-  { name: 'Restaurante San José',      category: 'Gastronomía', initial: 'SJ', color: '#E25C5C', logo: '/logos/sanjose.png',           imgClass: 'h-28 sm:h-40 max-w-[260px] sm:max-w-[380px]' },
-  { name: 'Material Eléctrico Laguna', category: 'Comercio',    initial: 'ME', color: '#22C55E', logo: '/logos/materialelectrico.png', imgClass: 'h-20 sm:h-28 max-w-[220px] sm:max-w-[320px]' },
+  { name: 'Ferretería Solap',          category: 'Comercio',    initial: 'FS', color: '#E8A020', logo: '/logos/solap.webp',            imgClass: 'h-28 sm:h-40 max-w-[260px] sm:max-w-[380px]' },
+  { name: 'Ferretería La Conse',       category: 'Comercio',    initial: 'LC', color: '#00D4FF', logo: '/logos/laconse500x500.webp',    imgClass: 'h-20 sm:h-28 max-w-[220px] sm:max-w-[320px]' },
+  { name: 'Restaurante San José',      category: 'Gastronomía', initial: 'SJ', color: '#E25C5C', logo: '/logos/sanjose.webp',           imgClass: 'h-28 sm:h-40 max-w-[260px] sm:max-w-[380px]' },
+  { name: 'Material Eléctrico Laguna', category: 'Comercio',    initial: 'ME', color: '#22C55E', logo: '/logos/materialelectrico.webp', imgClass: 'h-20 sm:h-28 max-w-[220px] sm:max-w-[320px]' },
 ];
 
 export function Clients() {

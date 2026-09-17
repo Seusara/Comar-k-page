@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://comar-k.com/sitemap.xml

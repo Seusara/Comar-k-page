@@ -31,7 +31,7 @@ export function Navbar() {
         <div className="flex items-center justify-between h-16 lg:h-20">
 
           {/* Logo */}
-          <img src="/logos/comark.png" className="h-16 w-auto max-h-full" style={{ filter: 'brightness(0) invert(1)' }} alt="Comar-K" />
+          <img src="/logos/comark.webp" className="h-16 w-auto max-h-full" style={{ filter: 'brightness(0) invert(1)' }} alt="Comar-K" />
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center gap-8">

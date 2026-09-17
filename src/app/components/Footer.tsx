@@ -14,7 +14,7 @@ export function Footer() {
           {/* Marca */}
           <div className="lg:col-span-2">
             <div className="mb-4">
-              <img src="/logos/comark.png" className="h-24 w-auto" style={{ filter: 'brightness(0) invert(1)' }} alt="Comar-K" />
+              <img src="/logos/comark.webp" className="h-24 w-auto" style={{ filter: 'brightness(0) invert(1)' }} alt="Comar-K" />
             </div>
             <p className="text-[#444] text-sm max-w-xs leading-relaxed">
               Páginas web para negocios locales. Sin anticipos, sin contratos.
@@ -66,7 +66,15 @@ export function Footer() {
 
         <div className="pt-8 border-t border-[#141414] flex flex-col sm:flex-row justify-between items-center gap-3">
           <p className="text-[#333] text-xs">Comarca Lagunera · México</p>
-          <p className="text-[#333] text-xs">© 2026 Comar-K Tecnología</p>
+          <div className="flex items-center gap-4">
+            <button
+              onClick={() => document.getElementById('privacidad')?.scrollIntoView({ behavior: 'smooth' })}
+              className="text-[#333] text-xs hover:text-white transition-colors"
+            >
+              Aviso de privacidad
+            </button>
+            <p className="text-[#333] text-xs">© 2026 Comar-K Tecnología</p>
+          </div>
         </div>
       </div>
     </footer>
